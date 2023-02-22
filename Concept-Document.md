@@ -3,7 +3,7 @@
 
 1. [GAME OVERVIEW](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#1-game-overview)  
 i. [HIGH CONCEPT](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#11-high-concept)
-2. [GAME FEATURES]()  
+2. [GAME FEATURES](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#2-game-features)  
 i. [UNIQUE SELLING POINTS]()
 3. [GAME OBJECTIVES]()  
 i. [SUB-OBJECTIVES]()
