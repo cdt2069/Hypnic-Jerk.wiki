@@ -7,7 +7,7 @@ i. [HIGH CONCEPT]()
 i. [UNIQUE SELLING POINTS]()
 3. [GAME OBJECTIVES]()  
 i. [SUB-OBJECTIVES]()
-4. [PREMISE]()  
+4. [PREMISE](Premise)  
 i. [GAME SETTING]()  
 ii. [PLAYER'S ROLE]()
 
