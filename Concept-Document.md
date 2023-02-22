@@ -39,7 +39,12 @@ Hypnic Jerk is a 2D Platformer-Puzzle game where the player navigates the dream 
 ---
 
 ## 3 Game Objectives
-The game's main objective is to get through all successive layers of the dream world. Each layer traversable through door. However, the door cannot be opened without destroying it. To destroy the door, players must hurl a box towards it using the powerups in the level. The catch is the box must not touch the floor once interacted with. 
+
+The game's main objective is to get through all successive layers of the dream world. Each layer traversable through door. However, the door cannot be opened without destroying it. To destroy the door, players must hurl a box towards it using the powerups in the level. The catch is the box must not touch the floor once interacted with.
+
+<img src="https://user-images.githubusercontent.com/114516875/220755365-3098dd81-cbf9-405d-899e-4dd9d4c7272d.jpg" width="" height="">  
+
+<img src="https://user-images.githubusercontent.com/114516875/220755587-9603e431-6c5d-4951-803d-e61cee82bd6b.jpg" width="400" height="320">
 
 ### 3.1 Sub-Objectives
 Players will need to time jumps and movements to traverse the environment, as well as utilize powerups effectively to keep the box moving in the air. 
@@ -49,6 +54,8 @@ In addition, players will have to avoid hazards present in the dream layer, such
 
 ## 4 Premise
 Hypnic Jerk is a dive into the subconscious of reclusive young-adult, Onto. Seldom leaving their apartment except for basic amenities, they keep themself secluded in their own bubble of reality. Their day-to-day life is one of calculated routine, every action and activity falls into place as intended. When the day ends and the blanket of night envelops the world, Onto is at the mercy of their own mind as they are thrust into the world of dreams. Questions keep mounting and Onto needs answers to what they see every night. 
+
+<img src="https://user-images.githubusercontent.com/114516875/220754133-7dc21b26-7eb8-46d9-a11e-6b3dfc80b261.jpg" width="250" height="300">
 
 ## 4.1 Game Setting
 The game takes place inside Onto's dream world. A cacophony of various sights, sounds, and concepts melded together giving the subconscious form. The dream world is split into various layers, each with a different theme pertaining to Onto as a person. Each layer will have a logic puzzle that must be solved in order to progress to the next layer. There will be 5 layers in total.
