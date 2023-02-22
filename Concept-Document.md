@@ -1,7 +1,7 @@
 
 # CONTENTS
 
-1. [GAME OVERVIEW]()  
+1. [GAME OVERVIEW](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#1-game-overview)  
 i. [HIGH CONCEPT]()
 2. [GAME FEATURES]()  
 i. [UNIQUE SELLING POINTS]()
