@@ -39,12 +39,16 @@ Hypnic Jerk is a 2D Platformer-Puzzle game where the player navigates the dream 
 ---
 
 ## 3 Game Objectives
+The game's main objective is to get through all successive layers of the dream world. Each layer traversable through door. However, the door cannot be opened without destroying it. To destroy the door, players must hurl a box towards it using the powerups in the level. The catch is the box must not touch the floor once interacted with. 
 
 ### 3.1 Sub-Objectives
+Players will need to time jumps and movements to traverse the environment, as well as utilize powerups effectively to keep the box moving in the air. 
+In addition, players will have to avoid hazards present in the dream layer, such as bottomless pits, and hostile creatures. 
 
 ---
 
 ## 4 Premise
+
 
 ## 4.1 Game Setting
 
