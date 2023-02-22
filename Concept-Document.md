@@ -23,7 +23,7 @@ ii. [PLAYER'S ROLE](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document
 
 ### 1.1 High Concept
 Hypnic Jerk is a 2D Platformer-Puzzle game where the player navigates the dream world of Onto, a reclusive young-adult who has developed a fascination with their dreams. Help Onto navigate deeper into their headspace by smashing open the doors of their mind. Players will need to acquire and use powerups, and avoid hazards all while considering the consequences of every action taken.
-> An esoteric world of sleep encompasses Onto's mind. Break the doors of the subconscious to delve deeper into their dreams and find the truth.
+> Similar to Yume Nikki in tone, but like 2D flash puzzlers of the late 2000s. An esoteric world of sleep encompasses Onto's mind. Break the doors of the subconscious to delve deeper into their dreams and find the truth. 
 
 
 ---
