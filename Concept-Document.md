@@ -9,7 +9,7 @@ i. [UNIQUE SELLING POINTS](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-D
 i. [SUB-OBJECTIVES](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#31-sub-objectives)
 4. [PREMISE](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#4-premise)  
 i. [GAME SETTING](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#41-game-setting)  
-ii. [PLAYER'S ROLE]()
+ii. [PLAYER'S ROLE](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document#42-players-role)
 
 ---
 
