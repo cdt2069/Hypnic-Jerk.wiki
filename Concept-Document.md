@@ -23,7 +23,7 @@ ii. [PLAYER'S ROLE](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document
 
 ### 1.1 High Concept
 Hypnic Jerk is a 2D Platformer-Puzzle game where the player navigates the dream world of Onto, a reclusive young-adult who has developed a fascination with their dreams. Help Onto navigate deeper into their headspace by smashing open the doors of their mind. Players will need to acquire and use powerups, and avoid hazards all while considering the consequences of every action taken.
-> An esoteric world of sleep encompasses Onto's dreams. Break the doors of the subconscious to delve deeper into their dreams and find the truth.
+> An esoteric world of sleep encompasses Onto's mind. Break the doors of the subconscious to delve deeper into their dreams and find the truth.
 
 
 ---
@@ -48,10 +48,10 @@ In addition, players will have to avoid hazards present in the dream layer, such
 ---
 
 ## 4 Premise
-
+Hypnic Jerk is a dive into the subconscious of reclusive young-adult, Onto. Seldom leaving their apartment except for basic amenities, they keep themself secluded in their own bubble of reality. Their day-to-day life is one of calculated routine, every action and activity falls into place as intended. When the day ends and the blanket of night envelops the world, Onto is at the mercy of their own mind as they are thrust into the world of dreams. Questions keep mounting and Onto needs answers to what they see every night. 
 
 ## 4.1 Game Setting
+The game takes place inside Onto's dream world. A cacophony of various sights, sounds, and concepts melded together giving the subconscious form. The dream world is split into various layers, each with a different theme pertaining to Onto as a person. Each layer will have a logic puzzle that must be solved in order to progress to the next layer. There will be 5 layers in total.
 
 ## 4.2 Player's Role
-
-
+The player will play as Onto navigating the layers of their dreams. The player will need to assess the layer's layout and resources available to progress.
