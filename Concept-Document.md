@@ -11,4 +11,4 @@ i. [SUB-OBJECTIVES]()
 i. [GAME SETTING]()  
 ii. [PLAYER'S ROLE]()
 
-## 1 GAME OVERVIEW
+## 1 Game Overview
