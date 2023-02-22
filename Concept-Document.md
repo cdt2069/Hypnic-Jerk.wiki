@@ -1,5 +1,5 @@
 
-### CONTENTS
+# CONTENTS
 
 1. [GAME OVERVIEW]()  
 i. [HIGH CONCEPT]()
