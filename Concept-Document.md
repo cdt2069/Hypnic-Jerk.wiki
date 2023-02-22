@@ -12,3 +12,15 @@ i. [GAME SETTING]()
 ii. [PLAYER'S ROLE]()
 
 ## 1 Game Overview
+
+* **TITLE:** Hypnic Jerk
+* **PLATFORM:** PC Standalone
+* **GENRE:** Puzzle
+* **RATING:** (E) ESRB
+* **TARGET:** Casual gamers (Ages 8-14)
+
+### 1.1 High Concept
+
+# 2 Game Features
+
+
