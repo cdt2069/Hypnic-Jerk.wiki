@@ -1,5 +1,5 @@
 
-## CONTENTS
+### CONTENTS
 
 1. [GAME OVERVIEW]()  
 i. [HIGH CONCEPT]()
@@ -10,3 +10,5 @@ i. [SUB-OBJECTIVES]()
 4. [PREMISE]()  
 i. [GAME SETTING]()  
 ii. [PLAYER'S ROLE]()
+
+## 1 GAME OVERVIEW
