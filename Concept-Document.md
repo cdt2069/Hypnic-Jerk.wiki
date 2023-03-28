@@ -22,7 +22,7 @@ ii. [PLAYER'S ROLE](https://github.com/cdt2069/Hypnic-Jerk/wiki/Concept-Document
 * **TARGET:** Casual gamers (Ages 10-18)
 
 ### 1.1 High Concept
-Hypnic Jerk is a 2D Platformer-Puzzle game where the player navigates the dream world of Onto, a reclusive young-adult who has developed a fascination with their dreams. Help Onto navigate deeper into their headspace by smashing open the doors of their mind. Players will need to acquire and use powerups, and avoid hazards all while considering the consequences of every action taken.
+Hypnic Jerk is a 2D Platformer-Puzzle game where the player navigates the dream world of Onto, a reclusive young-adult (who is a circle now) who has developed a fascination with their dreams. Help Onto navigate deeper into their headspace by smashing open the doors of their mind. Players will need to acquire and use powerups, and avoid hazards all while considering the consequences of every action taken.
 > Similar to Yume Nikki in tone, but like 2D flash puzzlers of the late 2000s. An esoteric world of sleep encompasses Onto's mind. Break the doors of the subconscious to delve deeper into their dreams and find the truth. 
 
 
@@ -48,7 +48,7 @@ The game's main objective is to get through all successive layers of the dream w
 
 ### 3.1 Sub-Objectives
 Players will need to time jumps and movements to traverse the environment, as well as utilize powerups effectively to keep the box moving in the air. 
-In addition, players will have to avoid hazards present in the dream layer, such as bottomless pits, and hostile creatures. 
+In addition, players will have to avoid hazards present in the dream layer, such as bottomless pits. 
 
 ---
 
@@ -58,7 +58,7 @@ Hypnic Jerk is a dive into the subconscious of reclusive young-adult, Onto. Seld
 <img src="https://user-images.githubusercontent.com/114516875/220754133-7dc21b26-7eb8-46d9-a11e-6b3dfc80b261.jpg" width="250" height="300">
 
 ## 4.1 Game Setting
-The game takes place inside Onto's dream world. A cacophony of various sights, sounds, and concepts melded together giving the subconscious form. The dream world is split into various layers, each with a different theme pertaining to Onto as a person. Each layer will have a logic puzzle that must be solved in order to progress to the next layer. There will be 5 layers in total.
+The game takes place inside Onto's dream world. A cacophony of various sights, sounds, and concepts melded together giving the subconscious form. The dream world is split into various layers, each with a different theme pertaining to Onto as a person. Each layer will have a logic puzzle that must be solved in order to progress to the next layer. There will be 2 layers in total.
 
 ## 4.2 Player's Role
 The player will play as Onto navigating the layers of their dreams. The player will need to assess the layer's layout and resources available to progress.
